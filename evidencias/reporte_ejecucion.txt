@@ -1,0 +1,16 @@
+============================================================
+  REPORTE DE EJECUCION — ETL BIBLIOTECA
+============================================================
+Nombre del alumno  : Cesar Emilio
+Fecha y hora       : 2026-07-05 18:58:54
+Archivo procesado  : prestamos_biblioteca_100.csv
+------------------------------------------------------------
+Filas leidas       : 100
+Filas cargadas     : 98
+Filas rechazadas   : 2
+Estado final       : FINALIZADO_CON_ERRORES
+------------------------------------------------------------
+Errores detectados :
+  [1] Fila CSV 100 | id_prestamo=5099 | total_multa incorrecto (esperado=70, encontrado=40.0)
+  [2] Fila CSV 101 | id_prestamo=5002 | id_prestamo duplicado
+============================================================
